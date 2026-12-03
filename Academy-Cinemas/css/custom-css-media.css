@@ -1,0 +1,29 @@
+@media screen and (min-width: 320px) {
+    h1 { font-size: calc(50px + (100 - 50) * ((100vw - 320px) / (1920 - 320))); }
+    h4 { font-size: calc(25px + (35 - 25) * ((100vw - 320px) / (1920 - 320))); }
+    .lead, .btn { font-size: calc(16px + (18 - 16) * ((100vw - 320px) / (1920 - 320))); }
+}
+@media screen and (max-width: 990px) {
+    .navbar-collapse {
+        background-color: var(--secondary-color);
+        border-bottom: 5px solid rgb(98, 0, 0);
+        margin-top: 14px;
+        margin-left: -15px;
+        margin-right: -15px;
+    }
+    .nav-link { margin-left: 20px; }
+    .dropdown-item { text-align: left; padding-left: 60px; white-space: normal; }
+}
+@media screen and (max-width: 1200px) {
+    html { scroll-padding-top: 300px; }
+    img { margin-bottom: 30px; }
+    .container { padding: 50px; }
+}
+/* Additional small-screen adjustments */
+@media screen and (max-width: 575px) {
+    .navbar-brand { font-size: 30px; padding-left: 5px; }
+    .container { padding: 20px; }
+    #header-image { padding-top: 80px; }
+    h3 { font-size: 36px; }
+    .dropdown-item { padding-left: 20px; font-size: 24px; }
+}
